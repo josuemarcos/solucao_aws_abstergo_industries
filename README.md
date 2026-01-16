@@ -17,7 +17,7 @@ Etapa 1:
 
 Etapa 2: 
 - [Amazon API Gateway]
-- [Garantir a segurança do ambiente da Abstergo Industries, fazendo uma esposição segura de suas APIs, bem como fazendo a distribuição otimizada das requisições dos diversos clientes (aplicativo WEB, mobile etc.), bem como fazendo o balanceamento de carga entre as instâncias ativas, já que também possui integração com o AWS Lambda]
+- [Garantir a segurança do ambiente da Abstergo Industries, fazendo uma exposição segura de suas APIs, bem como fazendo a distribuição otimizada das requisições dos diversos clientes (aplicativo WEB, mobile etc.) e o balanceamento de carga entre as instâncias ativas, já que também possui integração com o AWS Lambda]
 - [Exposição das APIs da Abstergo Industries para: aplicativo mobile, sistema web e integração com parceiros, eliminando custos com servidores web e balanceadores de carga, sendo cobrado um valor fixo por requisição]
 
 Etapa 3: 
